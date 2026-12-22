@@ -1,7 +1,7 @@
-# JuniorFallPortfolioTemplate
+# SeniorFallPortfolioTemplate
 
 
-Welcome to your **Junior Fall Portfolio repository**.
+Welcome to your **Senior Fall Portfolio repository**.
 
 This project is where you will turn the work you’ve already curated into a **professional, creative, and personal website** that represents **who you are and what you can do** as a programmer.
 
